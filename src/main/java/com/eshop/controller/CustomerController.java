@@ -17,8 +17,7 @@ public class CustomerController {
 
     @PostMapping("/new-customer")
     public boolean newCustomer(@RequestBody Customer customer){
-        service.newCustomer(customer);
-        return true;
+        return service.newCustomer(customer);
     }
 
     @GetMapping("/all-customer")
